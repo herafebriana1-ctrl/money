@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#f5f6f8"><link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icon.svg">
+<title>Money Manager</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="status"><span id="clock">23:50</span><span class="status-right">● ◉ ▥ ▴ 4G ▰</span></div>
+<div class="app">
+<header class="header">
+ <h1 id="pageTitle">Transaksi</h1>
+ <div class="head-actions">
+  <button class="head-btn" id="reminder" aria-label="Pengingat">♟</button>
+  <button class="head-btn" id="transfer" aria-label="Transfer">⇄</button>
+  <button class="head-btn" id="search" aria-label="Cari">⌕</button>
+  <button class="account-filter" id="accountFilter">▣ <span>Semua</span>⌄</button>
+ </div>
+</header>
+<main id="screen"></main>
+<button class="fab" id="add">＋</button>
+<nav class="bottom">
+ <button class="tab selected" data-tab="transactions"><span class="tabicon">▤</span><span>Transaksi</span></button>
+ <button class="tab" data-tab="dashboard"><span class="tabicon">▦</span><span>Dasbor</span></button>
+ <button class="tab" data-tab="summary"><span class="tabicon">⌁</span><span>Ringkasan</span></button>
+ <button class="tab" data-tab="accounts"><span class="tabicon">▰</span><span>Akun</span></button>
+ <button class="tab" data-tab="settings"><span class="tabicon">⚙</span><span>Pengaturan</span></button>
+</nav>
+</div>
+<div class="shade hidden" id="shade"><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script></body></html>
